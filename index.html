@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Médico</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex flex-col">
+
+    <nav class="bg-[#B97AC3] shadow-lg px-8 py-4">
+
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+
+            <div class="flex items-center gap-4">
+
+                <div>
+                    <img src="logo.png" alt="logo" class="w-25 h-20">
+
+                </div>
+
+                <div>
+
+                    <h1 class="text-4xl font-bold text-[#842692]">
+                        MEDIKIT
+                    </h1>
+
+
+
+                </div>
+
+            </div>
+
+            <div class="flex items-center gap-5">
+
+                <div class=" flex text-center">
+
+                    <p class="text-lg font-bold text-gray-800">
+                        Doctor conectado:
+                    </p>
+
+                    <p id="doctorNombre" class="text-lg font-bold text-gray-800">
+
+                    </p>
+
+                </div>
+
+
+                <button id="cerrarSesion"
+                    class="bg-red-500 hover:bg-red-700 text-white px-5 py-3 rounded-xl transition">
+
+                    Cerrar Sesión
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <main class="flex-1 p-8">
+
+        <div class="max-w-6xl mx-auto">
+
+
+            <div>
+
+                <div class="mb-8">
+
+                    <h1 class="text-4xl font-bold text-[#842692]">
+                        Panel de Turnos Médicos
+                    </h1>
+
+                    <p class="text-gray-500 mt-2">
+                        Administra pacientes y turnos médicos
+                    </p>
+
+                </div>
+
+                <form id="formTurno" class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+
+                    <input type="text" id="paciente" placeholder="Nombre del paciente"
+                        class="border p-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+
+                    <input type="text" id="medico" placeholder="Especialidad"
+                        class="border p-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+
+                    <input type="date" id="fecha"
+                        class="border p-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+
+                    <button class="bg-[#842692] hover:bg-[#B97AC3] text-white p-3 rounded-xl md:col-span-3 transition">
+
+                        Agregar Turno
+
+                    </button>
+
+                </form>
+
+                <div id="listaTurnos" class="space-y-4">
+
+                    <div class="bg-gray-100 p-5 rounded-2xl shadow flex justify-between items-center">
+
+                        <div>
+
+                            <h2 class="text-2xl font-bold text-[#842692]">
+
+                            </h2>
+
+                            <p class="mt-2">
+                                <strong>Especialidad:</strong>
+                            </p>
+
+                            <p>
+                                <strong>Fecha:</strong>
+                            </p>
+
+                            <p>
+                                <strong>Doctor:</strong>
+                            </p>
+
+                        </div>
+
+                        <button class="bg-red-500 hover:bg-red-700 text-white px-5 py-3 rounded-xl transition">
+
+                            Eliminar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="bg-[#B97AC3] shadow-inner mt-10">
+
+        <div class="max-w-7xl mx-auto px-8 py-6 flex flex-col md:flex-row justify-center items-center gap-4">
+
+            <div>
+
+                <h2 class="text-4xl font-bold text-[#842692] ">
+                    MEDIKIT
+                </h2>
+
+
+
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
